@@ -54,7 +54,7 @@ them.
 To stop loading this plugin's guides and server, run
 `/plugin uninstall skylens@northstar-dental` and restart Claude Code.
 Uninstalling the plugin does not disconnect Claude Code from SkyLens. In SkyLens,
-open **Settings → Assistant → Connected assistants**, choose **Disconnect** beside
+open **Connections → AI Assistants → Connected assistants**, choose **Disconnect** beside
 the connection you made from Claude Code, and confirm. Use the account that
 connected it.
 If you connected SkyLens separately in another Claude app, disconnect it there as
